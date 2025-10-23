@@ -21,20 +21,27 @@ function App() {
 
       <h1>Vite + React</h1>
       <div className="card">
+       
+        <p>
         <button onClick={() => setCount(count + step)}>
           Press this to increase the count! {count}
         </button>
-        <p>
+        </p>
+        
+          <p>
           <button onClick={() => setCount(count - step)}
             disabled={count- step  < 0}>
         Press this to decrease the count! {count}
         </button>
+        </p>
+        
+        <p>
         <button onClick={() => setCount(0)}>
   Reset Count
 </button>
-
+</p>
           Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
+        
         <p aria-live="polite">Count: {count}</p>
       </div>
       <p className="read-the-docs">
