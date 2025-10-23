@@ -4,7 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(1)
+  const [count, setCount] = useState(0)
   const [step, setStep] = useState(1)
 
   return (
@@ -27,7 +27,7 @@ function App() {
           Press this to increase the count! {count}
         </button>
         </p>
-        
+
           <p>
           <button onClick={() => setCount(count - step)}
             disabled={count- step  < 0}>
